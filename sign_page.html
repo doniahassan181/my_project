@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <style>
+        #box{
+            width: 400px;
+            margin-top: 15px;
+            padding: 10px;
+            border: solid 1px azure;
+            border-radius: 20px;
+            background-color: rgb(226, 236, 244);
+        }
+
+        #sub_btn{
+            width: 150px;
+            font-size: 20px;
+            background-color:rgb(93, 133, 163) ;
+            color: azure;
+            padding: 10px;
+            border-radius: 5px;
+
+        }
+        .labels{
+            color:rgb(35, 76, 106);
+            font-size: 18px; 
+        }
+
+    </style>
+</head>
+<body style="background-color: rgb(145, 161, 172);"> 
+    <center>
+
+        <form >
+            <div id="box">
+                <h1 style="color: rgb(32, 65, 89);">Sign In</h1>
+                <br>
+                <label for="f_name" class="labels"><b>First name: </b></label>
+                <br>
+                <input type="text" name="f_name" id="f_name" placeholder="Ex:Oliver" required>
+                <br><br>
+
+                <label for="l_name" class="labels"><b>Last Name: </b></label>
+                <br>
+                <input type="text" name="l_name" id="l_name" placeholder="Ex:Twist" required>
+                <br><br>
+
+                <label for="age" class="labels"><b>Age: </b></label>
+                <br>
+                <input type="number" name="age" id="age" placeholder="Ex:20" required>
+                <br><br>
+                
+
+                <label for="status" class="labels"><b>Status: </b></label>
+
+                <label for="student">Student</label>
+                <input type="radio" name="status" id="student" required>
+                <label for="graduate">Graduate</label>
+                <input type="radio" name="status" id="graduate" required>
+
+                <br><br>
+
+                <label for="email" class="labels"><b>Email Address: </b></label>
+                <br>
+                <input type="email" name="email" id="email" placeholder="Ex:Oliver_Twist20@gmail.com" required>
+                <br><br>
+                
+
+
+                
+                <label for="password" class="labels"><b>Password: </b></label>
+                <br>
+                <input type="password" name="password" id="password" required>
+                <br><br>
+
+                
+                <label for="repassword" class="labels"><b>Repeat Password: </b></label>
+                <br>
+                <input type="password" name="repassword" id="repassword" required>
+                <br><br>
+
+                <label for="city" class="labels"><b> City: </b></label>
+                <select name="city" id="city" style="font-size: 16px; background-color:rgb(99, 135, 163);color:azure">
+                    <option value="0">Cairo</option>
+                    <option value="0">Alexandria</option>
+                    <option value="0">Giza</option>
+                    <option value="0">Mansoura</option>
+                    <option value="0">Port Said</option>
+                    <option value="0">Damietta</option>
+
+
+                </select>
+
+                <br><br><br><br>
+
+                <button type="submit" id="sub_btn">Submit</button>
+            
+            </div>
+
+
+        </form>
+    </center>
+
+
+    <script>
+
+
+        let submit_button = document.querySelector("#sub_btn")
+
+        submit_button.addEventListener("mouseover",event =>
+        {
+            event.target.style.backgroundColor = "rgb(35, 76, 106)";
+        })
+        
+        submit_button.addEventListener("mouseout",event =>
+        {
+            event.target.style.backgroundColor = "rgb(93, 133, 163)";
+        })
+
+    </script>
+
+
+
+
+</body>
+</html>
